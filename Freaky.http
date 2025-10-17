@@ -1,0 +1,6 @@
+@Freaky_HostAddress = http://localhost:5209
+
+GET {{Freaky_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
